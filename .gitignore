@@ -1,0 +1,13 @@
+# personal helper files
+.DS_Store
+# build outputs
+/dist/
+# environment secrets
+.env
+AGENTS.md
+# dependency caches
+node_modules/
+# temporary logs
+*.log
+# coverage bundles
+coverage/
